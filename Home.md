@@ -1,0 +1,2 @@
+Welcome to the IPL-Won-Predication wiki!
+his project uses machine learning techniques to predict the winner of Indian Premier League (IPL) matches based on historical match data and team statistics. It includes data preprocessing, feature engineering, model training, and evaluation using algorithms like Logistic Regression, Random Forest, and XGBoost. The goal is to provide data-driven insights and accurate predictions for upcoming IPL games.
